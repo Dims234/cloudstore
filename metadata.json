@@ -1,0 +1,6 @@
+{
+  "name": "CloudStore — E-Commerce & Cloud Inventory System",
+  "description": "Full-stack AWS-ready e-commerce storefront and cloud inventory management platform with real-time stock analytics, transactional checkout, and S3-compatible storage abstraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
